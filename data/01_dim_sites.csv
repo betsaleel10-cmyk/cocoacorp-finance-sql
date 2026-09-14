@@ -1,0 +1,6 @@
+SiteID,SiteName,Country,Region,SiteType,Division,HasGrinding,BaseGrindingCapacity_ktpa
+CIV-ABJ,Abidjan Grinding & Export,Cote d'Ivoire,West Africa,Grinding & Export,Global Cocoa Africa,True,220
+CIV-SPY,San Pedro Grinding,Cote d'Ivoire,West Africa,Grinding,Global Cocoa Africa,True,150
+GHA-TEM,Tema Grinding & Export,Ghana,West Africa,Grinding & Export,Global Cocoa Africa,True,180
+CMR-DLA,Douala Sourcing Hub,Cameroon,Central Africa,Sourcing,Global Cocoa Africa,False,0
+NGA-LAG,Lagos Export Entity,Nigeria,West Africa,Sourcing & Export,Global Cocoa Africa,False,0

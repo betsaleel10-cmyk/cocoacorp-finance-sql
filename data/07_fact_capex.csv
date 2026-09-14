@@ -1,0 +1,17 @@
+CapexID,Year,SiteID,ProjectName,Category,CapexRequested_USD,CapexApproved_USD,Status,ExpectedCompletion
+CX-001,2023,CIV-ABJ,Grinding Line 3 Upgrade,Expansion,8500000,6963903.0,Completed,2024-12-31
+CX-002,2024,CIV-ABJ,Solar Power Installation,Sustainability,3200000,2750421.0,Completed,2024-12-31
+CX-003,2025,CIV-ABJ,SAP S/4HANA Rollout,Digitalization,1400000,1240492.0,Completed,2025-12-31
+CX-004,2026,CIV-ABJ,Warehouse Expansion,Expansion,4100000,3930856.0,Approved - Not Started,2027-12-31
+CX-005,2023,CIV-SPY,Wastewater Treatment Plant,Sustainability,2100000,1862831.0,Approved - In Progress,2023-12-31
+CX-006,2024,CIV-SPY,Press Line Modernization,Maintenance,3600000,3566959.0,Approved - In Progress,2024-12-31
+CX-007,2025,CIV-SPY,Port Logistics Upgrade,Expansion,2800000,2160198.0,Completed,2026-12-31
+CX-008,2023,GHA-TEM,Grinding Capacity Debottlenecking,Expansion,6700000,6118716.0,Completed,2024-12-31
+CX-009,2024,GHA-TEM,Energy Efficiency Retrofit,Sustainability,1900000,1848335.0,Completed,2024-12-31
+CX-010,2025,GHA-TEM,Automated Weighbridge & Silos,Digitalization,1100000,1041502.0,Completed,2025-12-31
+CX-011,2026,GHA-TEM,Cocoa Butter Press Expansion,Expansion,5400000,0.0,Pending Approval,2027-12-31
+CX-012,2024,CMR-DLA,Sourcing Hub Digitalization,Digitalization,650000,571414.0,Approved - In Progress,2024-12-31
+CX-013,2025,CMR-DLA,Farmer Training Center,Sustainability,480000,430668.0,Completed,2025-12-31
+CX-014,2023,NGA-LAG,Export Terminal Upgrade,Expansion,1800000,1562762.0,Completed,2024-12-31
+CX-015,2025,NGA-LAG,Traceability Platform Rollout,Digitalization,900000,789741.0,Completed,2025-12-31
+CX-016,2026,NGA-LAG,Quality Control Lab,Maintenance,650000,584219.0,Approved - Not Started,2026-12-31

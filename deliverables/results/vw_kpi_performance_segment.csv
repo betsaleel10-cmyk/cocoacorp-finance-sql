@@ -1,0 +1,76 @@
+SiteID,SiteName,FiscalYear,Quarter,EBIT_USD_M,EBIT_Margin_pct,ROIC_pct,EBIT_Tercile,EBIT_Performance_Segment
+CMR-DLA,Douala Sourcing Hub,FY2026,Q3,5.72,0.0862,0.2253,1,Faible
+CMR-DLA,Douala Sourcing Hub,FY2024,Q3,5.81,0.0692,0.1593,1,Faible
+CMR-DLA,Douala Sourcing Hub,FY2024,Q2,6.32,0.0811,0.204,1,Faible
+NGA-LAG,Lagos Export Entity,FY2023,Q1,6.39,0.0916,0.2401,1,Faible
+CMR-DLA,Douala Sourcing Hub,FY2023,Q4,6.49,0.0961,0.2298,1,Faible
+CMR-DLA,Douala Sourcing Hub,FY2023,Q3,6.73,0.1006,0.2525,1,Faible
+NGA-LAG,Lagos Export Entity,FY2025,Q3,6.86,0.0765,0.1878,1,Faible
+CMR-DLA,Douala Sourcing Hub,FY2023,Q1,7.15,0.1094,0.2838,1,Faible
+NGA-LAG,Lagos Export Entity,FY2026,Q1,7.17,0.0845,0.1978,1,Faible
+CMR-DLA,Douala Sourcing Hub,FY2024,Q1,7.21,0.1081,0.2748,1,Faible
+CMR-DLA,Douala Sourcing Hub,FY2023,Q2,7.22,0.1229,0.3008,1,Faible
+NGA-LAG,Lagos Export Entity,FY2024,Q4,7.22,0.0752,0.1599,1,Faible
+CMR-DLA,Douala Sourcing Hub,FY2025,Q3,7.29,0.1054,0.2544,1,Faible
+CMR-DLA,Douala Sourcing Hub,FY2026,Q2,7.76,0.1117,0.2674,1,Faible
+CMR-DLA,Douala Sourcing Hub,FY2025,Q2,8.02,0.1025,0.256,1,Faible
+CMR-DLA,Douala Sourcing Hub,FY2026,Q1,8.15,0.1131,0.3026,1,Faible
+NGA-LAG,Lagos Export Entity,FY2023,Q2,8.21,0.1065,0.2687,1,Faible
+NGA-LAG,Lagos Export Entity,FY2024,Q3,8.44,0.0846,0.2209,1,Faible
+CMR-DLA,Douala Sourcing Hub,FY2024,Q4,8.6,0.0904,0.2175,1,Faible
+NGA-LAG,Lagos Export Entity,FY2026,Q2,9.24,0.1122,0.2742,1,Faible
+CMR-DLA,Douala Sourcing Hub,FY2025,Q4,9.35,0.1336,0.349,1,Faible
+NGA-LAG,Lagos Export Entity,FY2023,Q3,9.44,0.12,0.3155,1,Faible
+NGA-LAG,Lagos Export Entity,FY2023,Q4,9.51,0.1167,0.2908,1,Faible
+NGA-LAG,Lagos Export Entity,FY2024,Q2,9.56,0.105,0.2229,1,Faible
+NGA-LAG,Lagos Export Entity,FY2025,Q1,9.59,0.1056,0.2688,1,Faible
+NGA-LAG,Lagos Export Entity,FY2025,Q2,10.09,0.1091,0.2762,2,Moyen
+CMR-DLA,Douala Sourcing Hub,FY2025,Q1,10.1,0.1209,0.3019,2,Moyen
+NGA-LAG,Lagos Export Entity,FY2026,Q3,10.3,0.1263,0.3223,2,Moyen
+NGA-LAG,Lagos Export Entity,FY2024,Q1,10.37,0.1237,0.3048,2,Moyen
+NGA-LAG,Lagos Export Entity,FY2025,Q4,10.58,0.1215,0.2872,2,Moyen
+CIV-SPY,San Pedro Grinding,FY2025,Q1,15.73,0.0888,0.2291,2,Moyen
+CIV-SPY,San Pedro Grinding,FY2024,Q4,15.79,0.082,0.2232,2,Moyen
+CIV-SPY,San Pedro Grinding,FY2023,Q2,16.65,0.1179,0.3001,2,Moyen
+CIV-ABJ,Abidjan Grinding & Export,FY2026,Q1,17.3,0.0743,0.1996,2,Moyen
+CIV-SPY,San Pedro Grinding,FY2025,Q3,17.62,0.0998,0.2539,2,Moyen
+CIV-ABJ,Abidjan Grinding & Export,FY2023,Q1,17.9,0.0856,0.1935,2,Moyen
+CIV-SPY,San Pedro Grinding,FY2023,Q3,18.63,0.1107,0.2589,2,Moyen
+GHA-TEM,Tema Grinding & Export,FY2025,Q3,18.79,0.0833,0.2072,2,Moyen
+GHA-TEM,Tema Grinding & Export,FY2025,Q1,18.94,0.0743,0.1776,2,Moyen
+CIV-SPY,San Pedro Grinding,FY2026,Q2,19.11,0.112,0.2715,2,Moyen
+CIV-SPY,San Pedro Grinding,FY2023,Q4,19.2,0.1247,0.3459,2,Moyen
+CIV-SPY,San Pedro Grinding,FY2025,Q4,19.28,0.1034,0.2622,2,Moyen
+CIV-SPY,San Pedro Grinding,FY2023,Q1,19.52,0.1219,0.3114,2,Moyen
+CIV-SPY,San Pedro Grinding,FY2024,Q2,20.07,0.1129,0.3076,2,Moyen
+CIV-SPY,San Pedro Grinding,FY2026,Q3,20.23,0.1221,0.2971,2,Moyen
+GHA-TEM,Tema Grinding & Export,FY2026,Q2,20.38,0.0968,0.2281,2,Moyen
+CIV-ABJ,Abidjan Grinding & Export,FY2025,Q4,20.72,0.0853,0.2068,2,Moyen
+CIV-SPY,San Pedro Grinding,FY2024,Q1,21.19,0.1208,0.2976,2,Moyen
+CIV-SPY,San Pedro Grinding,FY2026,Q1,21.32,0.1245,0.3081,2,Moyen
+GHA-TEM,Tema Grinding & Export,FY2023,Q4,21.55,0.105,0.2596,2,Moyen
+GHA-TEM,Tema Grinding & Export,FY2023,Q1,22.04,0.1199,0.3056,3,Élevé
+CIV-ABJ,Abidjan Grinding & Export,FY2025,Q2,22.08,0.082,0.2173,3,Élevé
+GHA-TEM,Tema Grinding & Export,FY2023,Q3,22.14,0.1072,0.2603,3,Élevé
+CIV-ABJ,Abidjan Grinding & Export,FY2023,Q2,22.35,0.1065,0.2576,3,Élevé
+GHA-TEM,Tema Grinding & Export,FY2024,Q3,22.71,0.0875,0.2112,3,Élevé
+CIV-SPY,San Pedro Grinding,FY2025,Q2,22.91,0.1174,0.2806,3,Élevé
+GHA-TEM,Tema Grinding & Export,FY2025,Q2,22.92,0.0966,0.2366,3,Élevé
+CIV-ABJ,Abidjan Grinding & Export,FY2025,Q3,23.06,0.0959,0.251,3,Élevé
+GHA-TEM,Tema Grinding & Export,FY2024,Q1,23.13,0.1161,0.2637,3,Élevé
+CIV-ABJ,Abidjan Grinding & Export,FY2023,Q4,23.37,0.1021,0.2562,3,Élevé
+CIV-ABJ,Abidjan Grinding & Export,FY2024,Q1,23.38,0.0961,0.2397,3,Élevé
+GHA-TEM,Tema Grinding & Export,FY2024,Q4,23.71,0.0882,0.2031,3,Élevé
+GHA-TEM,Tema Grinding & Export,FY2024,Q2,23.78,0.1099,0.258,3,Élevé
+GHA-TEM,Tema Grinding & Export,FY2023,Q2,24.0,0.1335,0.3694,3,Élevé
+CIV-ABJ,Abidjan Grinding & Export,FY2024,Q3,24.5,0.0822,0.2187,3,Élevé
+CIV-ABJ,Abidjan Grinding & Export,FY2026,Q3,24.58,0.0913,0.223,3,Élevé
+CIV-SPY,San Pedro Grinding,FY2024,Q3,24.87,0.1223,0.2808,3,Élevé
+CIV-ABJ,Abidjan Grinding & Export,FY2025,Q1,25.0,0.0846,0.2268,3,Élevé
+GHA-TEM,Tema Grinding & Export,FY2026,Q3,25.49,0.1279,0.3564,3,Élevé
+CIV-ABJ,Abidjan Grinding & Export,FY2023,Q3,26.91,0.1163,0.2972,3,Élevé
+GHA-TEM,Tema Grinding & Export,FY2026,Q1,26.99,0.1249,0.3197,3,Élevé
+CIV-ABJ,Abidjan Grinding & Export,FY2024,Q2,28.21,0.1032,0.2843,3,Élevé
+CIV-ABJ,Abidjan Grinding & Export,FY2024,Q4,28.81,0.0914,0.2296,3,Élevé
+GHA-TEM,Tema Grinding & Export,FY2025,Q4,29.78,0.1345,0.3539,3,Élevé
+CIV-ABJ,Abidjan Grinding & Export,FY2026,Q2,31.0,0.1195,0.2986,3,Élevé

@@ -1,0 +1,19 @@
+SiteID,SiteName,CostCategory,Total_Actual_USD
+CIV-ABJ,Abidjan Grinding & Export,Factory Costs,79430099.0
+CIV-ABJ,Abidjan Grinding & Export,Supply Chain Costs,24862359.0
+CIV-ABJ,Abidjan Grinding & Export,SG&A,22489746.0
+CIV-ABJ,Abidjan Grinding & Export,Sustainability Costs,8965303.0
+CIV-SPY,San Pedro Grinding,Factory Costs,52648786.0
+CIV-SPY,San Pedro Grinding,Supply Chain Costs,16167866.0
+CIV-SPY,San Pedro Grinding,SG&A,12224682.0
+CIV-SPY,San Pedro Grinding,Sustainability Costs,6115330.0
+CMR-DLA,Douala Sourcing Hub,Supply Chain Costs,9977531.0
+CMR-DLA,Douala Sourcing Hub,SG&A,6584378.0
+CMR-DLA,Douala Sourcing Hub,Sustainability Costs,4514145.0
+GHA-TEM,Tema Grinding & Export,Factory Costs,65350648.0
+GHA-TEM,Tema Grinding & Export,Supply Chain Costs,22221174.0
+GHA-TEM,Tema Grinding & Export,SG&A,19502427.0
+GHA-TEM,Tema Grinding & Export,Sustainability Costs,8114310.0
+NGA-LAG,Lagos Export Entity,Supply Chain Costs,10939455.0
+NGA-LAG,Lagos Export Entity,SG&A,7472272.0
+NGA-LAG,Lagos Export Entity,Sustainability Costs,2817787.0

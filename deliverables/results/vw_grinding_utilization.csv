@@ -1,0 +1,13 @@
+SiteID,SiteName,Year,BaseGrindingCapacity_ktpa,Grinding_Volume_kt,Capacity_Utilization_pct
+CIV-ABJ,Abidjan Grinding & Export,2023,220.0,217.58,98.9
+CIV-ABJ,Abidjan Grinding & Export,2024,220.0,198.4,90.2
+CIV-ABJ,Abidjan Grinding & Export,2025,220.0,203.56,92.5
+CIV-ABJ,Abidjan Grinding & Export,2026,220.0,143.16,65.1
+CIV-SPY,San Pedro Grinding,2023,150.0,148.93,99.3
+CIV-SPY,San Pedro Grinding,2024,150.0,133.68,89.1
+CIV-SPY,San Pedro Grinding,2025,150.0,140.19,93.5
+CIV-SPY,San Pedro Grinding,2026,150.0,101.63,67.8
+GHA-TEM,Tema Grinding & Export,2023,180.0,178.13,99.0
+GHA-TEM,Tema Grinding & Export,2024,180.0,160.34,89.1
+GHA-TEM,Tema Grinding & Export,2025,180.0,167.6,93.1
+GHA-TEM,Tema Grinding & Export,2026,180.0,119.7,66.5
