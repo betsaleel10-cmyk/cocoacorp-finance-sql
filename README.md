@@ -5,8 +5,8 @@ africains d'une division cacao (Global Cocoa Africa), sur la période **FY2023 �
 (FY2026 clôturé jusqu'à août ; sept-déc 2026 en forecast). Toutes les données sont
 synthétiques — voir `scripts/generate_dataset.py`.
 
-Le brief complet (contexte, 15 questions business, livrables attendus) est dans
-`SQL - Analyse Finance CocoaCorp Africa.docx`.
+Le projet répond à 15 questions business de la direction Finance Afrique : chaque question a sa requête
+dans `sql/queries/` et sa réponse synthétique dans `deliverables/insights.md`.
 
 ## Structure du projet
 
