@@ -1,5 +1,5 @@
 -- ============================================================================
--- Vues enrichies — dataset dérivé pour l'analyse Finance Barry Callebaut Africa
+-- Vues enrichies — dataset dérivé pour l'analyse Finance CocoaCorp Africa
 -- Livrable "Dataset enrichi" : ajoute les colonnes dérivées demandées.
 --   - Variance Budget vs Actual (et vs estimation fin d'année)  -> vw_financials_variance
 --   - Utilisation de la capacité de broyage                     -> vw_grinding_utilization

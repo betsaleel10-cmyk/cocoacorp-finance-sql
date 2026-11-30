@@ -1,4 +1,4 @@
-# Finance Analytics — Barry Callebaut Africa (projet SQL)
+# Finance Analytics — CocoaCorp Africa (projet SQL)
 
 Analyse SQL fictive de la performance financière, opérationnelle et durable de 5 sites
 africains d'une division cacao (Global Cocoa Africa), sur la période **FY2023 à FY2026**
@@ -6,7 +6,7 @@ africains d'une division cacao (Global Cocoa Africa), sur la période **FY2023 �
 synthétiques — voir `scripts/generate_dataset.py`.
 
 Le brief complet (contexte, 15 questions business, livrables attendus) est dans
-`SQL - Analyse Finance Barry Callebaut Africa.docx`.
+`SQL - Analyse Finance CocoaCorp Africa.docx`.
 
 ## Structure du projet
 

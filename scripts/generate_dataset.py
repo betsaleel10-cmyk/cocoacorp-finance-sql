@@ -1,12 +1,12 @@
 """
-Generates a fictional Finance dataset modeled on the Barry Callebaut Group
+Generates a fictional Finance dataset modeled on a large cocoa-processing group
 "Finance Data Analyst Africa" role: production/grinding KPIs, sourcing costs,
 sustainability KPIs, monthly closing financials (actual/budget/forecast),
 CAPEX, quarterly profitability KPIs and cost benchmarking across African sites.
 
 All company names, sites, numbers and figures are entirely fictional and are
 built only from the public job description to practice FP&A / data analysis
-skills (Excel, Power Query, Power BI, VBA). This is NOT real Barry Callebaut
+skills (Excel, Power Query, Power BI, VBA). This is NOT real company
 data.
 
 Run:  python scripts/generate_dataset.py
@@ -309,7 +309,7 @@ benchmark.to_csv(DATA_DIR / "09_fact_cost_benchmark.csv", index=False)
 # 8. Combined Excel workbook (for Power Query / Power BI / Excel practice)
 # ---------------------------------------------------------------------------
 
-xlsx_path = DATA_DIR / "BarryCallebaut_Africa_FinanceDataset.xlsx"
+xlsx_path = DATA_DIR / "CocoaCorp_Africa_FinanceDataset.xlsx"
 with pd.ExcelWriter(xlsx_path, engine="openpyxl") as writer:
     SITES.to_excel(writer, sheet_name="dim_sites", index=False)
     calendar.to_excel(writer, sheet_name="dim_calendar", index=False)

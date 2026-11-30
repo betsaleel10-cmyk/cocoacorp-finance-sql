@@ -1,7 +1,7 @@
-# Document Insights — Finance Analytics Barry Callebaut Africa
+# Document Insights — Finance Analytics CocoaCorp Africa
 
 Synthèse des réponses aux 15 questions business (mail manager, voir `SQL - Analyse Finance
-Barry Callebaut Africa.docx`), obtenues via les requêtes SQL de `sql/queries/`. Résultats
+CocoaCorp Africa.docx`), obtenues via les requêtes SQL de `sql/queries/`. Résultats
 détaillés exportés en CSV dans `deliverables/results/`. Données 100 % fictives.
 
 ## 1. Vue d'ensemble — dernière année fiscale clôturée (FY2025)

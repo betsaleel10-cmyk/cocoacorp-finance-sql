@@ -1,5 +1,5 @@
 -- ============================================================================
--- Schema — Barry Callebaut Africa Finance Dataset (SQLite)
+-- Schema — CocoaCorp Africa Finance Dataset (SQLite)
 -- Modele en etoile : dim_sites / dim_calendar au centre, 7 tables de faits.
 -- Voir docs/data_dictionary.md pour la description complete des colonnes.
 -- ============================================================================
